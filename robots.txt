@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://editionsrj8-art.github.io/addekhopakistan-website/sitemap.xml
